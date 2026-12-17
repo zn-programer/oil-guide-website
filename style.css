@@ -1,0 +1,396 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #0B2A5B;
+  --navy-light: #163D72;
+  --gold: #D6A640;
+  --background: #F7F9FC;
+  --text: #18263A;
+  --muted: #6B7789;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: white;
+  color: var(--text);
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+/* Navbar */
+
+.navbar {
+  background: white;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--navy);
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.brand img {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Hero */
+
+.hero {
+  background: var(--background);
+  padding: 85px 0;
+  overflow: hidden;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.tag {
+  display: inline-block;
+  background: #E9EFF8;
+  color: var(--navy);
+  padding: 7px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 1.6;
+  margin: 18px 0;
+  color: var(--navy);
+}
+
+.hero h1 span {
+  color: var(--gold);
+  display: block;
+}
+
+.hero-text p {
+  color: var(--muted);
+  line-height: 2;
+  max-width: 540px;
+  font-size: 15px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.download-btn {
+  background: var(--navy);
+  color: white;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.download-btn:hover {
+  background: var(--navy-light);
+  transform: translateY(-3px);
+}
+
+.download-icon {
+  font-size: 22px;
+}
+
+.platform {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.hero-image {
+  flex: 0 0 330px;
+  height: 330px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.image-circle {
+  position: absolute;
+  width: 290px;
+  height: 290px;
+  border-radius: 50%;
+  background: #E7EDF6;
+}
+
+.hero-image img {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 20px #0B2A5B25);
+}
+
+/* Features */
+
+.features {
+  padding: 80px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading span {
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  margin-top: 10px;
+  font-size: 27px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.feature-card {
+  padding: 25px 18px;
+  border: 1px solid #E9EDF3;
+  border-radius: 15px;
+  transition: .2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.feature-icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  color: var(--navy);
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+/* Download */
+
+.download-section {
+  background: var(--background);
+  padding: 75px 0;
+}
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 32px;
+  background-color: #0b5b1f;
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  border-radius: 10px;
+  border: 2px solid #0B2A5B;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.download-btn:hover {
+  background-color: #D6A640;
+  border-color: #D6A640;
+  color: #0B2A5B;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+.download-card {
+  max-width: 650px;
+  margin: auto;
+  background: var(--navy);
+  color: white;
+  border-radius: 22px;
+  padding: 45px 25px;
+  text-align: center;
+}
+
+.download-card img {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.download-card h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.download-card > p {
+  color: #D7DFEA;
+  font-size: 14px;
+  line-height: 2;
+  max-width: 470px;
+  margin: 0 auto;
+}
+
+.main-download-btn {
+  margin: 25px auto 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: fit-content;
+  min-width: 200px;
+  padding: 13px 25px;
+  background: var(--gold);
+  color: var(--navy);
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 800;
+  transition: .2s;
+}
+
+.main-download-btn:hover {
+  background: #E7BA5D;
+  transform: translateY(-3px);
+}
+
+.main-download-btn span:last-child {
+  font-size: 23px;
+}
+
+.download-info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #D7DFEA;
+  font-size: 12px;
+}
+
+.download-card .install-note {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #B9C7DA;
+}
+
+/* Footer */
+
+footer {
+  padding: 22px 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .hero {
+    padding: 55px 0;
+  }
+
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .hero-text p {
+    margin: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-image {
+    flex-basis: auto;
+    width: 100%;
+    height: 240px;
+  }
+
+  .image-circle {
+    width: 220px;
+    height: 220px;
+  }
+
+  .hero-image img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 22px;
+  }
+
+  .download-card {
+    padding: 35px 18px;
+  }
+}
